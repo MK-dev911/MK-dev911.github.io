@@ -634,6 +634,7 @@ h1, h2, h3, .display {
   position: absolute; bottom: 0;
   width: 140px; height: 62vh;
   background: linear-gradient(180deg, var(--night-soft), var(--night-mid));
+  -webkit-clip-path: polygon(50% 0%, 20% 100%, 80% 100%);
   clip-path: polygon(50% 0%, 20% 100%, 80% 100%);
   opacity: .55;
 }
@@ -708,6 +709,7 @@ h1, h2, h3, .display {
   z-index: 20;
   pointer-events: auto;
   text-decoration: none;
+  -webkit-user-select: none;
   user-select: none;
 }
 
@@ -783,6 +785,7 @@ h1, h2, h3, .display {
 
 .mushroom-house .mh-click-hint {
   cursor: pointer;
+  -webkit-user-select: none;
   user-select: none;
 }
 
@@ -896,6 +899,7 @@ h1, h2, h3, .display {
   width:22px;
   height:34px;
   background:var(--moss);
+  -webkit-clip-path: polygon(50% 0%,100% 100%,0% 100%);
   clip-path:polygon(50% 0%,100% 100%,0% 100%);
   opacity:.9
 }
@@ -997,6 +1001,7 @@ h1, h2, h3, .display {
   z-index: 5 !important;
   opacity: 1 !important;
   display: block !important;
+  -webkit-clip-path: none !important;
   clip-path: none !important;
   animation: none !important;
   transition: none !important;
